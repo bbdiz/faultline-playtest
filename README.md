@@ -1,6 +1,6 @@
 [![Faultline](title.jpg)](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-# [⬇ Download Faultline, build 30, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
+# [⬇ Download Faultline, build 31, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
 1. Click the download above (about 775 MB).
 2. Right-click **Faultline.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -12,7 +12,7 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **Playing together:** one of you opens a game and reads out the code, the others choose **Join a friend** and type it in. Everybody needs this same build. Nobody needs an Epic account.
 
-**You had build 22 or older?** Extract this one into a new folder. The two cannot play together.
+**You had build 30 or older?** Extract this one into a new folder. Different builds cannot play together.
 
 ![Ranked with friends: your group on one side, computers on the other](friends.jpg)
 
@@ -23,6 +23,13 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ## What it is
 
 A one-lane battle arena. Fourteen heroes, bots that learned by playing each other, a ranked ladder against the computer, and games with friends by code.
+
+## New in build 31
+
+- **Attacks land:** when you catch somebody, the swing starts and hits. A Flicker in the first 60% of a swing still escapes it, after that it is too late.
+- **Bots defend their base,** come to the middle before the first creeps, and zigzag much less.
+- **The first creeps** set off 5 seconds earlier.
+- **Fixed:** music that ran out of step in big fights, and Ondrel's ultimate is much quieter.
 
 ## New since build 22
 
