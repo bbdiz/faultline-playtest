@@ -1,8 +1,8 @@
 [![Faultline](title.jpg)](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-# [⬇ Download Faultline, build 31, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
+# [⬇ Download Faultline, build 32, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-1. Click the download above (about 775 MB).
+1. Click the download above (about 790 MB).
 2. Right-click **Faultline.zip** and choose **Extract All**. It does not start from inside the zip.
 3. Open the folder **Faultline** and start **Faultline.exe**.
 
@@ -12,7 +12,7 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **Playing together:** one of you opens a game and reads out the code, the others choose **Join a friend** and type it in. Everybody needs this same build. Nobody needs an Epic account.
 
-**You had build 30 or older?** Extract this one into a new folder. Different builds cannot play together.
+**You had build 31 or older?** Extract this one into a new folder. Different builds cannot play together.
 
 ![Ranked with friends: your group on one side, computers on the other](friends.jpg)
 
@@ -23,6 +23,12 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ## What it is
 
 A one-lane battle arena. Fourteen heroes, bots that learned by playing each other, a ranked ladder against the computer, and games with friends by code.
+
+## New in build 32
+
+- **Clearer numbers** for damage and gold: flat, thin and a little larger.
+- **Bots make up their mind:** they keep moving between trades, and when they back off they really go instead of turning back and forth.
+- **Tavrin's W** always throws lightning ahead of him, also when his rods are in the ground.
 
 ## New in build 31
 
