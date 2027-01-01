@@ -1,8 +1,8 @@
 [![Faultline](title.jpg)](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-# [⬇ Download Faultline, build 32, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
+# [⬇ Download Faultline, build 35, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-1. Click the download above (about 790 MB).
+1. Click the download above (about 805 MB).
 2. Right-click **Faultline.zip** and choose **Extract All**. It does not start from inside the zip.
 3. Open the folder **Faultline** and start **Faultline.exe**.
 
@@ -12,17 +12,29 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **Playing together:** one of you opens a game and reads out the code, the others choose **Join a friend** and type it in. Everybody needs this same build. Nobody needs an Epic account.
 
-**You had build 31 or older?** Extract this one into a new folder. Different builds cannot play together.
+**You had build 32 or older?** Extract this one into a new folder. Different builds cannot play together.
 
 ![Ranked with friends: your group on one side, computers on the other](friends.jpg)
 
-![Iskra grows a fern of frost out of the ground](iskra.jpg)
+![Sorrel, the riderless horse, has galloped through the enemy](sorrel.jpg)
 
-![Brogar smashes his axe into the lane](brogar.jpg)
+![Gloam calls his thrown lamp back, and it slows whoever it passes](gloam.jpg)
 
 ## What it is
 
-A one-lane battle arena. Fourteen heroes, bots that learned by playing each other, a ranked ladder against the computer, and games with friends by code.
+A one-lane battle arena. Sixteen heroes, bots that learned by playing each other, a ranked ladder against the computer, and games with friends by code.
+
+## New since build 32
+
+- **Sorrel, the riderless horse:** a warhorse whose king is long dead. Your creeps follow him and join in with everything he does.
+- **Gloam, a mage of shadows** with a lamp at his belt. The less health an enemy has, the more his spells hurt.
+- **Mirelle's new ultimate, Kaleidoscope:** six mirrors in a ring. Her shots at an enemy inside bounce on, and whoever leaves is cut and slowed.
+- **Vaelis** hits faster after her E, her passive works on creeps too, and her ultimate is easier to land.
+- **Marks for your team:** Alt + left click says "over here" or "attack", Alt + right click says "get back". Computer teammates follow them.
+- **Spells go off at once,** also when you aim further than they reach. Flicker too.
+- **Tooltips that explain:** how much of a spell's damage comes from its rank, your hero and your items, and what the next rank brings.
+- **Harder bots:** they play better together in 2 v 2 and 3 v 3.
+- **Also:** a new hero choice in two columns, stronger weak items, better recommended builds, and camera settings.
 
 ## New in build 32
 
