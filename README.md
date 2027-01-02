@@ -1,6 +1,6 @@
 [![Faultline](title.jpg)](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
-# [⬇ Download Faultline, build 36, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
+# [⬇ Download Faultline, build 37, for Windows](https://github.com/bbdiz/faultline-playtest/releases/latest/download/Faultline.zip)
 
 1. Click the download above (about 810 MB).
 2. Right-click **Faultline.zip** and choose **Extract All**. It does not start from inside the zip.
@@ -12,7 +12,7 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 
 **Playing together:** one of you opens a game and reads out the code, the others choose **Join a friend** and type it in. Everybody needs this same build. Nobody needs an Epic account.
 
-**You had build 35 or older?** Extract this one into a new folder. Different builds cannot play together.
+**You had build 36 or older?** Extract this one into a new folder. Different builds cannot play together.
 
 ![Ranked with friends: your group on one side, computers on the other](friends.jpg)
 
@@ -23,6 +23,13 @@ If Windows reports a virus instead, **leave your protection on**, do not start t
 ## What it is
 
 A one-lane battle arena. Sixteen heroes, bots that learned by playing each other, a ranked ladder against the computer, and games with friends by code.
+
+## New since build 36
+
+- **Bots react when you hit them:** they hit back if it is worth it, or step out of your reach, instead of going on with the creeps.
+- **They get away in time** with Flicker and their spells, and they flicker after you to finish a kill.
+- **Better company** in 2 v 2 and 3 v 3: alone against two they walk back sooner, and they no longer stand inside each other.
+- **Harder at the same rating:** around a new player's rank they win most matches against the bots of build 36.
 
 ## New since build 35
 
